@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Frases Inspiradoras</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(to right, #87ceeb, #dbefff);
+      font-family: Arial, sans-serif;
+    }
+
+    .caja {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      width: 350px;
+    }
+
+    h1 {
+      color: #1e3a8a;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 12px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+      transform: scale(1.05);
+    }
+
+    #frase {
+      margin-top: 25px;
+      font-size: 20px;
+      color: #333;
+      min-height: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="caja">
+    <h1>✨ Frases Inspiradoras ✨</h1>
+
+    <button onclick="mostrarFrase()">
+      Presióname
+    </button>
+
+    <div id="frase"></div>
+  </div>
+
+  <script>
+    const frases = [
+      "Nunca te rindas 🚀",
+      "Tú puedes lograrlo 💪",
+      "Cada día es una nueva oportunidad 🌟",
+      "Los errores ayudan a aprender 📚",
+      "Confía en ti mismo 😎",
+      "El esfuerzo trae recompensas 🏆"
+    ];
+
+    function mostrarFrase() {
+      const random = Math.floor(Math.random() * frases.length);
+      document.getElementById("frase").innerText = frases[random];
+    }
+  </script>
+
+</body>
+</html>
